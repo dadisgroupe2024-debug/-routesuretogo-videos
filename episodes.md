@@ -1,5 +1,17 @@
 # Épisodes – Route Sûre Togo
 
+## 💡 Idée d'Asher pour le 11/12/2026 (à faire en priorité)
+
+Demandée par Asher le 10/12. Ce sujet est l'épisode de 11 h du 11/12 (série « Règle méconnue #2 », décor écran), puis on raye cette section.
+- Sujet : les phares, ou quel feu allumer et quand.
+- Message central, à marteler : beaucoup de gens roulent TOUJOURS en feux de route (pleins phares) et ne savent même pas qu'il existe plusieurs feux.
+- À expliquer :
+  - les différents feux : position, croisement (« codes »), route (pleins phares), brouillard ;
+  - le soir et la nuit : quand passer en feux de route, et quand repasser en codes (quelqu'un en face, ou un véhicule devant soi) ;
+  - en centre-ville : quels feux utiliser ;
+  - le matin : brume ou poussière d'harmattan en décembre, quels feux allumer.
+- Vérifier les règles dans le code de la route togolais, ou dans une source officielle ou de presse togolaise, et citer la source. Ne donner aucun chiffre sans source.
+
 | N° | Date | Sujet | Format |
 |----|------|-------|--------|
 | 01 | 2026-11-28 | 6 réflexes (casque, téléphone, alcool, surcharge, piétons) | Liste de réflexes ✓/✗ |
