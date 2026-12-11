@@ -1,17 +1,5 @@
 # Épisodes – Route Sûre Togo
 
-## 💡 Idée d'Asher pour le 11/12/2026 (à faire en priorité)
-
-Demandée par Asher le 10/12. Ce sujet est l'épisode de 11 h du 11/12 (série « Règle méconnue #2 », décor écran), puis on raye cette section.
-- Sujet : les phares, ou quel feu allumer et quand.
-- Message central, à marteler : beaucoup de gens roulent TOUJOURS en feux de route (pleins phares) et ne savent même pas qu'il existe plusieurs feux.
-- À expliquer :
-  - les différents feux : position, croisement (« codes »), route (pleins phares), brouillard ;
-  - le soir et la nuit : quand passer en feux de route, et quand repasser en codes (quelqu'un en face, ou un véhicule devant soi) ;
-  - en centre-ville : quels feux utiliser ;
-  - le matin : brume ou poussière d'harmattan en décembre, quels feux allumer.
-- Vérifier les règles dans le code de la route togolais, ou dans une source officielle ou de presse togolaise, et citer la source. Ne donner aucun chiffre sans source.
-
 | N° | Date | Sujet | Format |
 |----|------|-------|--------|
 | 01 | 2026-11-28 | 6 réflexes (casque, téléphone, alcool, surcharge, piétons) | Liste de réflexes ✓/✗ |
@@ -28,3 +16,5 @@ Demandée par Asher le 10/12. Ce sujet est l'épisode de 11 h du 11/12 (série �
 | 12 | 2026-12-09 | Chauffeur trop rapide pendant les fêtes : demander calmement de ralentir, s'attacher (ceinture/casque), descendre au prochain arrêt sûr ; rappel Kévé (RN5), déc. 2025 : taxi contre pick-up, 1 mort, 5 blessés graves | Que faire si… #2 – v2, « Commente VOYAGE » (19 h 30, décor crème) |
 | 13 | 2026-12-10 | Enfant à moto : 3 gestes (derrière, pas devant sur le réservoir ; casque à sa taille et attaché ; montrer l'exemple) | Parents & élèves #1 – v2, « Commente ENFANT » (11 h, décor écran) |
 | 14 | 2026-12-10 | Histoire vraie : semi-remorque contre minibus, RN1 sortie nord de Gléï (Ogou), fin janvier 2026 : 10 morts dont 5 mineurs, 10 blessés graves ; leçons : un enfant = un siège, ne pas monter dans un minibus surchargé ou aux pneus lisses | Histoire vraie #3 – v2, « Commente MINIBUS » (19 h 30, décor crème) |
+| 15 | 2026-12-11 | Les phares (idée d'Asher) : plusieurs feux (position, codes ~30 m, pleins phares ~100 m, antibrouillard) ; la nuit : pleins phares sur route vide, codes si quelqu'un en face ou devant ; en ville : codes ; matin d'harmattan : feux allumés + ralentir | Règle méconnue #2 – v2, « Commente PHARES » (11 h, décor écran) |
+| 16 | 2026-12-11 | Contrôles renforcés (ministère de la Sécurité, 10/11/2026) : 3 erreurs sanctionnées : contresens/couper le terre-plein, téléphone en roulant (même à moto), sans permis/casque/ceinture | 3 erreurs #2 – v2, « Commente CONTRÔLE » (19 h 30, décor crème) |
