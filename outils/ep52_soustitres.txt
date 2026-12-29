@@ -1,0 +1,5 @@
+Cet appel peut sauver une vie. | Au 118, donne ces 3 informations.
+Info 1. | Où es-tu ? | Le quartier, la route, et un repère, comme une station.
+Info 2. | Que s'est-il passé ? | Combien de blessés, de véhicules, et y a-t-il du feu ?
+Info 3. | Il parle ? | Il respire ? | Il saigne fort ? | Et ne raccroche pas le premier.
+Commente ALERTE si tu retiens les 3 infos. | Et partage, pour qu'on sache tous appeler.
